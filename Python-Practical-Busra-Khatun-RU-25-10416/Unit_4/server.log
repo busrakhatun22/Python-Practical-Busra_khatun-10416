@@ -1,0 +1,20 @@
+2026-12-01 09:00:00 INFO Server started successfully
+2026-12-01 09:05:00 INFO User login successful
+2026-12-01 09:10:00 WARNING High memory usage detected
+2026-12-01 09:15:00 ERROR Database connection failed
+2026-12-01 09:20:00 INFO Database connection restored
+2026-12-01 09:25:00 INFO User requested dashboard
+2026-12-01 09:30:00 WARNING Slow network response
+2026-12-01 09:35:00 INFO Report generated successfully
+2026-12-01 09:40:00 ERROR File not found
+2026-12-01 09:45:00 INFO File uploaded successfully
+2026-12-01 09:50:00 INFO User logout successful
+2026-12-01 09:55:00 WARNING Disk space is low
+2026-12-01 10:00:00 INFO Backup started
+2026-12-01 10:05:00 INFO Backup completed
+2026-12-01 10:10:00 ERROR Permission denied
+2026-12-01 10:15:00 INFO Service checked
+2026-12-01 10:20:00 WARNING CPU usage is high
+2026-12-01 10:25:00 INFO Service running normally
+2026-12-01 10:30:00 INFO New user registered
+2026-12-01 10:35:00 ERROR Request timed out
